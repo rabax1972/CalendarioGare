@@ -1,5 +1,5 @@
 {
- "generatoIl": "2026-12-08T18:27:49.842Z",
+ "generatoIl": "2026-12-09T22:15:37.264Z",
  "stagione": "2026/27",
  "fonti": [
   {
@@ -35,8 +35,8 @@
    "nome": "FIPAV – campionati nazionali (federvolley.it)",
    "abilitata": true,
    "ok": true,
-   "ultimoSuccesso": "2026-11-22T22:16:41.496Z",
-   "ultimoTentativo": "2026-11-22T22:15:10.807Z",
+   "ultimoSuccesso": "2026-12-09T22:15:30.391Z",
+   "ultimoTentativo": "2026-12-09T22:15:17.866Z",
    "partite": 610,
    "nota": "Aggiornata a parte, non a ogni controllo automatico"
   }
