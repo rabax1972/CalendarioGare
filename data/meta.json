@@ -1,5 +1,5 @@
 {
- "generatoIl": "2026-12-11T05:54:47.687Z",
+ "generatoIl": "2026-12-11T23:32:23.593Z",
  "stagione": "2026/27",
  "fonti": [
   {
@@ -7,8 +7,8 @@
    "nome": "CSEN Parma – Torneo misto",
    "abilitata": true,
    "ok": true,
-   "ultimoSuccesso": "2026-12-11T05:53:39.813Z",
-   "ultimoTentativo": "2026-12-11T05:53:36.024Z",
+   "ultimoSuccesso": "2026-12-11T23:31:57.788Z",
+   "ultimoTentativo": "2026-12-11T23:31:48.185Z",
    "partite": 180
   },
   {
@@ -26,8 +26,8 @@
    "nome": "FIPAV Emilia-Romagna – campionati regionali",
    "abilitata": true,
    "ok": true,
-   "ultimoSuccesso": "2026-12-11T05:54:13.830Z",
-   "ultimoTentativo": "2026-12-11T05:53:39.815Z",
+   "ultimoSuccesso": "2026-12-11T23:32:14.724Z",
+   "ultimoTentativo": "2026-12-11T23:31:57.790Z",
    "partite": 756
   },
   {
