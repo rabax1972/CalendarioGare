@@ -35,23 +35,6 @@
   "coloreScuro": "#fde047"
  },
  {
-  "id": "crer-serie-c-f",
-  "nome": "Serie C femminile",
-  "nomeBreve": "C F",
-  "livello": "regionale",
-  "federazione": "FIPAV",
-  "genere": "femminile",
-  "categoria": "Serie C",
-  "stagione": "2026/27",
-  "fonte": "crer",
-  "fonteUrl": "https://crer.portalefipav.net/risultati-classifiche.aspx?PId=29422",
-  "gironi": [
-   "A"
-  ],
-  "colore": "#9f1239",
-  "coloreScuro": "#fda4af"
- },
- {
   "id": "crer-serie-d-m",
   "nome": "Serie D maschile",
   "nomeBreve": "D M",
@@ -67,6 +50,23 @@
   ],
   "colore": "#0f766e",
   "coloreScuro": "#5eead4"
+ },
+ {
+  "id": "crer-serie-c-f",
+  "nome": "Serie C femminile",
+  "nomeBreve": "C F",
+  "livello": "regionale",
+  "federazione": "FIPAV",
+  "genere": "femminile",
+  "categoria": "Serie C",
+  "stagione": "2026/27",
+  "fonte": "crer",
+  "fonteUrl": "https://crer.portalefipav.net/risultati-classifiche.aspx?PId=29422",
+  "gironi": [
+   "A"
+  ],
+  "colore": "#9f1239",
+  "coloreScuro": "#fda4af"
  },
  {
   "id": "crer-serie-d-f",

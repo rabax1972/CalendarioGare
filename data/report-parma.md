@@ -11,17 +11,17 @@ Per correggere: `data/whitelist-manuale.json` (aggiungere o escludere) e `data/a
 - **POL. AUDAX PARMA** — provincia PR dichiarata dalla fonte
 - **TECHCAB ENERGY VOLLEY PARMA** — provincia PR dichiarata dalla fonte
 
-### Serie C femminile (gironi A)
-
-- **SAN POLO SIMPEL** — provincia PR dichiarata dalla fonte
-- **OASI ENERGY NOCETO** — provincia PR dichiarata dalla fonte
-
 ### Serie D maschile (gironi A)
 
 - **LA SALLE SPORT CENTER** — provincia PR dichiarata dalla fonte
 - **GALAXY VOLLEY COLLECCHIO** — provincia PR dichiarata dalla fonte
 - **POLISPORTIVA BAGANZOLA** — provincia PR dichiarata dalla fonte
 - **ENERGY VOLLEY PARMA** — provincia PR dichiarata dalla fonte
+
+### Serie C femminile (gironi A)
+
+- **SAN POLO SIMPEL** — provincia PR dichiarata dalla fonte
+- **OASI ENERGY NOCETO** — provincia PR dichiarata dalla fonte
 
 ### Serie D femminile (gironi A)
 
