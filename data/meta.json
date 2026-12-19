@@ -1,5 +1,5 @@
 {
- "generatoIl": "2026-12-19T12:08:42.805Z",
+ "generatoIl": "2026-12-19T17:06:09.222Z",
  "stagione": "2026/27",
  "fonti": [
   {
@@ -8,7 +8,7 @@
    "abilitata": true,
    "ok": false,
    "ultimoSuccesso": "2026-12-18T23:43:12.895Z",
-   "ultimoTentativo": "2026-12-19T12:08:13.328Z",
+   "ultimoTentativo": "2026-12-19T17:05:41.028Z",
    "partite": 180,
    "errore": "HTTP 404 per https://www.volleymistocsenparma.it/Calendario"
   },
@@ -27,8 +27,8 @@
    "nome": "FIPAV Emilia-Romagna – campionati regionali",
    "abilitata": true,
    "ok": true,
-   "ultimoSuccesso": "2026-12-19T12:08:32.013Z",
-   "ultimoTentativo": "2026-12-19T12:08:14.925Z",
+   "ultimoSuccesso": "2026-12-19T17:05:58.703Z",
+   "ultimoTentativo": "2026-12-19T17:05:41.731Z",
    "partite": 756
   },
   {
