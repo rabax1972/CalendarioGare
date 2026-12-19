@@ -1,15 +1,16 @@
 {
- "generatoIl": "2026-12-18T23:43:56.168Z",
+ "generatoIl": "2026-12-19T12:08:42.805Z",
  "stagione": "2026/27",
  "fonti": [
   {
    "id": "csen",
    "nome": "CSEN Parma – Torneo misto",
    "abilitata": true,
-   "ok": true,
+   "ok": false,
    "ultimoSuccesso": "2026-12-18T23:43:12.895Z",
-   "ultimoTentativo": "2026-12-18T23:43:09.140Z",
-   "partite": 180
+   "ultimoTentativo": "2026-12-19T12:08:13.328Z",
+   "partite": 180,
+   "errore": "HTTP 404 per https://www.volleymistocsenparma.it/Calendario"
   },
   {
    "id": "fipav-parma",
@@ -26,8 +27,8 @@
    "nome": "FIPAV Emilia-Romagna – campionati regionali",
    "abilitata": true,
    "ok": true,
-   "ultimoSuccesso": "2026-12-18T23:43:46.896Z",
-   "ultimoTentativo": "2026-12-18T23:43:12.896Z",
+   "ultimoSuccesso": "2026-12-19T12:08:32.013Z",
+   "ultimoTentativo": "2026-12-19T12:08:14.925Z",
    "partite": 756
   },
   {
